@@ -120,6 +120,7 @@
    * DeepOF
    * DeepPoseKit
    * DeepSqueak
+   * Detail
    * Detect+Track
    * Detectron2
    * Development of EthoGrid, a YOLO-Based Software Package for Automatic Annotation of Behavior in Betta Fish, and Its Application in Testing the Potential Anxiolytic Function of Essential Oils
