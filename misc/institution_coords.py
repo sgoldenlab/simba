@@ -70,7 +70,7 @@ INSTITUTION_COORDS = {
     'Children’s Hospital of Philadelphia': [39.9477, -75.195],  # 3
     'Christian-Albrechts-Universität zu Kiel': [54.3458, 10.1131],  # 1
     'City University of Hong Kong': [22.34, 114.1697],  # 2
-    'Columbia University': [40.8078, -73.9625],  # 4
+    'Columbia University': [40.8078, -73.9625],  # 5
     'Columbia University Irving Medical Center': [40.842, -73.9437],  # 2
     'Concordia University': [45.4583, -73.6394],  # 2
     'Cornell University': [42.4529, -76.4801],  # 3
@@ -152,9 +152,9 @@ INSTITUTION_COORDS = {
     'Peking University School of Life Sciences': [39.9925, 116.3058],  # 1
     'Penn State University': [40.8129, -77.8711],  # 1
     'Philipps-University Marburg': [50.8125, 8.7722],  # 1
-    'Platea Biosciences': [42.2626, -71.8023],  # 3
+    'Platea Biosciences': [42.2626, -71.8023],  # 4
     'Polish Academy of Sciences': [52.2378, 21.0182],  # 5
-    'Pontificia Universidad Católica del Ecuador': [-0.21, -78.4917],  # 1
+    'Pontificia Universidad Católica del Ecuador': [-0.21, -78.4917],  # 2
     'Qingdao University': [35.9817, 120.1623],  # 1
     'Roche': [47.558, 7.602],  # 1
     'Rockefeller University': [40.7624, -73.9558],  # 1
@@ -219,7 +219,7 @@ INSTITUTION_COORDS = {
     'University of Tsukuba': [36.1071, 140.1007],  # 1
     'University of Veterinary Medicine Vienna': [48.2548, 16.4304],  # 2
     'University of Warsaw': [52.2216, 21.0074],  # 2
-    'University of Washington': [47.6553, -122.3035],  # 12
+    'University of Washington': [47.6553, -122.3035],  # 13
     'University of Wisconsin-Madison': [43.0803, -89.431],  # 1
     'University of the Basque Country': [43.3092, -2.0108],  # 3
     'Université Côte d’Azur': [43.717, 7.2676],  # 1
