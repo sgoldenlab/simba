@@ -169,6 +169,7 @@
    * FlyVISTA
    * Forestwalk
    * Frame-wise CNN classifier
+   * Freezing-Point
    * FreiPose
    * GESTURE
    * GrimACE

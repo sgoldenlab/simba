@@ -676,30 +676,57 @@ https://www.sciencedirect.com/science/article/pii/S0925231226015390,yes,2026,sch
 10.48550/arxiv.2611.24792,no,2026,openalex,2026-11-23,Training-free motion statistics match self-supervised behavior encoders
 10.7554/elife.86873.1.sa1,no,2023,openalex,2026-11-23,Reviewer #1 (Public Review): OpenApePose: a database of annotated ape photographs for pose estimation
 10.1038/s41598-026-77720-1,no,2026,openalex,2026-11-23,Establishment of a conditional knock-in mouse model for SARS-CoV-2 RNA-dependent RNA polymerase Nsp12
-10.64898/2026.08.20.746051,pending,2026,biorxiv,2026-11-30,Peripheral nerve-derived extracellular vesicles are dynamically regulated in chemotherapy-induced painful peripheral neuropathy
-10.64898/2026.09.10.750698,pending,2026,biorxiv,2026-11-30,Delta rhythm and voice familiarity organize neural entrainment in the infant brain
-10.64898/2026.11.23.767392,pending,2026,biorxiv,2026-11-30,An information theoretic approach to evaluating social behaviour in mice using automated home-cage monitoring
-10.64898/2026.11.24.768451,pending,2026,biorxiv,2026-11-30,Severity of Addiction-like Behaviors and Sex Distinctly Promote Oxycodone-Related Behaviors in Heterogeneous Stock Rats
-10.64898/2026.11.24.768951,pending,2026,biorxiv,2026-11-30,Neurogenic archetypes and diversifiers configure the molecular and functional organization of corticofugal output channels
-10.64898/2026.11.19.767964,pending,2026,biorxiv,2026-11-30,Within-group disagreements delay collective movement decisions in wild birds and primates
-10.64898/2026.11.17.767142,pending,2026,biorxiv,2026-11-30,The emergence and neural organisation of facial-expression information during ultra-brief vision
-10.64898/2026.11.23.768613,pending,2026,biorxiv,2026-11-30,Shank3 loss heightens social engagement among sibling cagemates and antagonism toward strangers
-10.64898/2026.11.23.768566,pending,2026,biorxiv,2026-11-30,Multimodal dynamics during naturalistic learning are associated with subsequent performance
-10.64898/2026.09.23.753806,pending,2026,biorxiv,2026-11-30,Distinct experience-dependent reorganization of rhythmic syllable tracking in 6-month-old term and preterm infants
-10.64898/2026.07.13.738262,pending,2026,biorxiv,2026-11-30,"Pre-anaesthetic anxiety phenotype stratifies anaesthesia EEG, acquired navigation, and post-anaesthesia sleep in sevoflurane-exposed mice"
-10.64898/2026.11.18.767490,pending,2026,biorxiv,2026-11-30,Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach
-10.64898/2026.11.23.768484,pending,2026,biorxiv,2026-11-30,An expanded GRAB sensor palette for multiplexed imaging of purinergic dynamics in vivo
-10.64898/2026.11.23.767072,pending,2026,biorxiv,2026-11-30,Evidence supporting resting-state power spectrum exponent as a non-invasive measure of neural-circuit excitation:inhibition balance in children with and without autism
-10.64898/2026.11.12.765589,pending,2026,biorxiv,2026-11-30,Top-down prefrontal connectivity accompanies perceptual breakthrough after interocular suppression
-10.64898/2026.11.23.768639,pending,2026,biorxiv,2026-11-30,Gaze and Pupil Patterns in ADHD and ASD during Naturalistic Viewing
-10.64898/2026.11.20.767874,pending,2026,biorxiv,2026-11-30,A signature of deep credit assignment in the human Orbitofrontal cortex
+10.64898/2026.08.20.746051,no,2026,biorxiv,2026-11-30,Peripheral nerve-derived extracellular vesicles are dynamically regulated in chemotherapy-induced painful peripheral neuropathy
+10.64898/2026.09.10.750698,no,2026,biorxiv,2026-11-30,Delta rhythm and voice familiarity organize neural entrainment in the infant brain
+10.64898/2026.11.23.767392,no,2026,biorxiv,2026-11-30,An information theoretic approach to evaluating social behaviour in mice using automated home-cage monitoring
+10.64898/2026.11.24.768451,no,2026,biorxiv,2026-11-30,Severity of Addiction-like Behaviors and Sex Distinctly Promote Oxycodone-Related Behaviors in Heterogeneous Stock Rats
+10.64898/2026.11.24.768951,no,2026,biorxiv,2026-11-30,Neurogenic archetypes and diversifiers configure the molecular and functional organization of corticofugal output channels
+10.64898/2026.11.19.767964,no,2026,biorxiv,2026-11-30,Within-group disagreements delay collective movement decisions in wild birds and primates
+10.64898/2026.11.17.767142,no,2026,biorxiv,2026-11-30,The emergence and neural organisation of facial-expression information during ultra-brief vision
+10.64898/2026.11.23.768613,no,2026,biorxiv,2026-11-30,Shank3 loss heightens social engagement among sibling cagemates and antagonism toward strangers
+10.64898/2026.11.23.768566,no,2026,biorxiv,2026-11-30,Multimodal dynamics during naturalistic learning are associated with subsequent performance
+10.64898/2026.09.23.753806,no,2026,biorxiv,2026-11-30,Distinct experience-dependent reorganization of rhythmic syllable tracking in 6-month-old term and preterm infants
+10.64898/2026.07.13.738262,no,2026,biorxiv,2026-11-30,"Pre-anaesthetic anxiety phenotype stratifies anaesthesia EEG, acquired navigation, and post-anaesthesia sleep in sevoflurane-exposed mice"
+10.64898/2026.11.18.767490,no,2026,biorxiv,2026-11-30,Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach
+10.64898/2026.11.23.768484,no,2026,biorxiv,2026-11-30,An expanded GRAB sensor palette for multiplexed imaging of purinergic dynamics in vivo
+10.64898/2026.11.23.767072,no,2026,biorxiv,2026-11-30,Evidence supporting resting-state power spectrum exponent as a non-invasive measure of neural-circuit excitation:inhibition balance in children with and without autism
+10.64898/2026.11.12.765589,no,2026,biorxiv,2026-11-30,Top-down prefrontal connectivity accompanies perceptual breakthrough after interocular suppression
+10.64898/2026.11.23.768639,no,2026,biorxiv,2026-11-30,Gaze and Pupil Patterns in ADHD and ASD during Naturalistic Viewing
+10.64898/2026.11.20.767874,no,2026,biorxiv,2026-11-30,A signature of deep credit assignment in the human Orbitofrontal cortex
 10.64898/2026.11.25.769261,pending,2026,biorxiv,2026-11-30,Contextual Guidance and Suppression in Visual Search: Probing Learned Attentional Settings With a Color Singleton
-10.64898/2026.11.25.769260,pending,2026,biorxiv,2026-11-30,Single-molecule motion profiling reveals direct and indirect effects of PolyQ expansion on huntingtin dynamics and molecular engagement
-10.64898/2026.11.23.768676,pending,2026,biorxiv,2026-11-30,"Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation"
-10.64898/2026.11.24.769042,pending,2026,biorxiv,2026-11-30,An Automated System for Examining Target Chasing and Interception in Rodents
+10.64898/2026.11.25.769260,no,2026,biorxiv,2026-11-30,Single-molecule motion profiling reveals direct and indirect effects of PolyQ expansion on huntingtin dynamics and molecular engagement
+10.64898/2026.11.23.768676,no,2026,biorxiv,2026-11-30,"Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation"
+10.64898/2026.11.24.769042,no,2026,biorxiv,2026-11-30,An Automated System for Examining Target Chasing and Interception in Rodents
 10.82308/37964,no,2026,openalex,2026-11-30,Studying light-evoked retinal responses following optogenetic vision therapy
 10.7554/elife.103586.2,no,2024,openalex,2026-11-30,Automated behavioral profiling reveals baseline phenotypes in marmosets
 10.17169/refubium-50213,no,2025,openalex,2026-11-30,Exploring social dynamics in a mouse model of autism: from behavioral patterns to molecular mechanisms
 10.1016/j.neubiorev.2026.107119,no,2026,openalex,2026-11-30,Translational insights into effort regulation and motivation in affective disorders
 10.64898/2026.11.24.769032,yes,2026,openalex,2026-11-30,"Detail: species-agnostic, generalizable animal behavior analysis using foundation model embeddings"
 10.1111/jne.70333,no,2026,openalex,2026-11-30,"Maternal neuroendocrine systems under dynamic environmental pressures: Scarcity, sickness, nutritional imbalance, and endocrine disruptions"
+10.64898/2026.11.28.769848,pending,2026,biorxiv,2026-12-07,Decoding Genetic and Environmental Influences on Brain Areas through Multilayer Connectomics
+10.1101/2025.07.31.667952,pending,2026,biorxiv,2026-12-07,Efficient uniform sampling explains non-uniform memory of narrative stories
+10.64898/2026.09.13.751236,pending,2026,biorxiv,2026-12-07,MERIT: A No-Code Platform for Unifying High-Precision Cognitive Assessment Across Laboratory and Real-World Settings
+10.64898/2026.11.29.769986,pending,2026,biorxiv,2026-12-07,Two pathways link lip movements to lexical semantic representations: envelope tracking and viseme-based prediction refinement
+10.64898/2026.11.29.765322,pending,2026,biorxiv,2026-12-07,Age-related enhancement of beta desynchronization during smartphone use
+10.64898/2026.11.30.770288,pending,2026,biorxiv,2026-12-07,Firing rate of locus coeruleus neurons shapes the predictability of pupil dynamics
+10.64898/2026.11.30.769778,pending,2026,biorxiv,2026-12-07,A framework for performance validation in video-based computer vision platforms for home-cage research
+10.64898/2026.11.24.769076,pending,2026,biorxiv,2026-12-07,Simulated low vision disrupts geometry-dependent contact-point selection during grasping
+10.64898/2026.12.01.770479,pending,2026,biorxiv,2026-12-07,Temporal dynamics of the competition between scene and people valence during complex social scene judgments
+10.64898/2025.11.29.691317,pending,2026,biorxiv,2026-12-07,World-centered sound location tuning in auditory cortex is anchored to behaviourally relevant locations
+10.64898/2026.11.30.770327,pending,2026,biorxiv,2026-12-07,Shared and distinct encoding across oculomotor functions in mouse superior colliculus
+10.64898/2026.07.30.741808,pending,2026,biorxiv,2026-12-07,No overlap in neurophysiological predictors of moment-to-moment fluctuations of behavioural variability and subjective attentional state
+10.64898/2026.09.15.751716,pending,2026,biorxiv,2026-12-07,Searching across working memory and perception
+10.64898/2026.12.02.770645,pending,2026,biorxiv,2026-12-07,Beyond conventional endpoints: sex differences and individual behavioral profiles in zebrafish (Danio rerio) responses to novelty
+10.64898/2026.12.02.770002,pending,2026,biorxiv,2026-12-07,Dissociated neural tracking of visual and linguistic features during sign language processing
+10.1101/2025.10.29.685430,pending,2026,biorxiv,2026-12-07,Temporal dynamics of peri-microsaccadic modulations within the foveola
+10.64898/2026.03.23.713050,pending,2026,biorxiv,2026-12-07,Integrating supervised and unsupervised machine learning for behavior segmentation reveals latent frailty signatures and improves aging clocks in isogenic and outbred mice
+10.64898/2026.12.02.770828,pending,2026,biorxiv,2026-12-07,Mechanistic Theory of Foraging on a Continuous Resource Landscape
+10.64898/2026.12.01.770592,pending,2026,biorxiv,2026-12-07,Generative AI enables large-scale dataset construction for generalizable animal behavior analysis
+10.1523/jneurosci.1173-26.2026,no,2026,openalex,2026-12-07,Brain-wide activity mapping distinguishes subcortical recruitment in isoflurane and wakefulness states
+10.1038/s41598-026-76629-z,no,2026,openalex,2026-12-07,Altered social cue processing in a mouse model of Fragile X Syndrome
+10.3389/fvets.2026.2008594,no,2026,openalex,2026-12-07,Development of an anatomical body coding scheme toward automated full-body pose estimation of domestic cats
+10.1177/07067437261456050,no,2026,openalex,2026-12-07,"Artificial Intelligence in Psychiatry Education: Interdisciplinary Approaches, Evidence-Based Strategies, and Preparing Canada's Future Psychiatrists"
+10.1007/s00530-026-02824-7,no,2026,openalex,2026-12-07,Invariant learning meets Mamba for time series forecasting
+10.5075/epfl-thesis-7201,no,2021,openalex,2026-12-07,The role of medial amygdala inhibitory neurons in regulating social behavior
+10.64898/2026.12.02.770489,yes,2026,openalex,2026-12-07,Freezing-Point: An adaptive open-source software for automated quantification of freezing behavior
+10.21203/rs.3.rs-3381843/v1,no,2023,semantic-scholar,2026-12-07,Characterization of early markers of disease progression in the mouse model of Mucopolysaccharidosis IIIB
