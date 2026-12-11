@@ -55,7 +55,7 @@ INSTITUTION_ALIASES = {
 INSTITUTION_COORDS = {
     'Amherst College': [42.3704, -72.5161],  # 1
     'Aquatic Technology Promotion Station of Xiangshan County': [29.4776, 121.8695],  # 1
-    'Arctic University of Norway': [69.6819, 18.9725],  # 1
+    'Arctic University of Norway': [69.6819, 18.9725],  # 2
     'BROAD Institute': [42.3626, -71.0866],  # 1
     'Biobizkaia Health Research Institute': [43.2983, -2.9903],  # 2
     'Boehringer Ingelheim Pharma GmbH & Co.': [49.9764, 8.0917],  # 1
@@ -198,7 +198,7 @@ INSTITUTION_COORDS = {
     'University of Haifa': [32.7609, 35.0205],  # 2
     'University of Hong Kong': [22.283, 114.1371],  # 5
     'University of Illinois Urbana-Champaign': [40.0762, -88.2233],  # 1
-    'University of Illinois at Chicago': [41.8676, -87.6524],  # 1
+    'University of Illinois at Chicago': [41.8676, -87.6524],  # 2
     'University of Maryland': [48.099, 11.582],  # 1
     'University of Massachusetts Dartmouth': [41.6225, -71.0073],  # 1
     'University of Melbourne': [-37.8241, 144.9171],  # 1
