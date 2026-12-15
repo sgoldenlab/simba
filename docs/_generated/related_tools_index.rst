@@ -341,6 +341,7 @@
    * Residual-guided visual context
    * Rethomics
    * RMScratcher
+   * RodeOFlow
    * RpiBeh
    * RTFED
    * Rtrack
@@ -370,6 +371,7 @@
    * Solomon Coder
    * Space-experiment behavior detector
    * Spatial-temporal window transformer
+   * Spec2Track
    * Sphynx
    * SqueakPose Studio
    * STCS
