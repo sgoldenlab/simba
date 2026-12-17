@@ -98,7 +98,7 @@ INSTITUTION_COORDS = {
     'Hiroshima University': [34.4016, 132.7207],  # 1
     'Hospital General Dr. Manuel Gea González': [19.3007, -99.188],  # 1
     'Hospital for Sick Children': [43.6573, -79.3876],  # 1
-    'Howard Hughes Medical Institute': [38.9985, -77.0796],  # 1
+    'Howard Hughes Medical Institute': [38.9985, -77.0796],  # 2
     'Humboldt University': [52.5178, 13.3936],  # 1
     'Hungarian Centre of Excellence for Molecular Medicine': [46.253, 20.1414],  # 1
     'IRCCS Humanitas Research Hospital': [45.3592, 9.1725],  # 1
@@ -118,6 +118,7 @@ INSTITUTION_COORDS = {
     'Lehigh University': [40.6068, -75.3782],  # 4
     'Linköping University': [58.3978, 15.5755],  # 1
     'MCCI Corporation': [42.443, -76.5019],  # 1
+    'MIT': [42.3583, -71.0966],  # 1
     'Macquarie University': [-33.7742, 151.1127],  # 2
     'Mahidol University': [13.7947, 100.3219],  # 1
     'Massachusetts General Hospital': [42.3629, -71.0688],  # 1
@@ -156,6 +157,7 @@ INSTITUTION_COORDS = {
     'Polish Academy of Sciences': [52.2378, 21.0182],  # 5
     'Pontificia Universidad Católica del Ecuador': [-0.21, -78.4917],  # 2
     'Qingdao University': [35.9817, 120.1623],  # 1
+    'Radboud University': [51.8215, 5.8634],  # 1
     'Roche': [47.558, 7.602],  # 1
     'Rockefeller University': [40.7624, -73.9558],  # 1
     'Rosalind Franklin University': [42.3022, -87.8585],  # 1
@@ -164,6 +166,7 @@ INSTITUTION_COORDS = {
     'Rutgers': [40.5204, -74.4645],  # 1
     'SISSA': [45.6787, 13.775],  # 1
     'SMART Biomedical Microsystems Laborator Université de Sherbrooke': [45.3785, -71.9245],  # 1
+    'Salk Institute': [32.887, -117.2461],  # 1
     'Salk Institute for Biological Studies': [32.8872, -117.2454],  # 1
     'Shiga University': [47.6691, -122.3127],  # 1
     'Shinshu University': [36.7116, 138.4936],  # 1
@@ -192,7 +195,7 @@ INSTITUTION_COORDS = {
     'University of British Columbia': [49.2579, -123.243],  # 1
     'University of Cagliari': [39.2238, 9.1217],  # 1
     'University of Calgary': [51.0751, -114.1388],  # 4
-    'University of California San Diego': [32.8792, -117.2311],  # 3
+    'University of California San Diego': [32.8792, -117.2311],  # 4
     'University of Cambridge': [52.1891, 0.1213],  # 1
     'University of Geneva': [46.1952, 6.1408],  # 3
     'University of Haifa': [32.7609, 35.0205],  # 2
@@ -226,7 +229,7 @@ INSTITUTION_COORDS = {
     'Université Laval': [46.7812, -71.2741],  # 1
     'Université de Bordeaux': [44.8097, -0.5974],  # 2
     'VA Boston': [42.2977, -71.1449],  # 1
-    'Vanderbilt University': [36.1438, -86.8028],  # 1
+    'Vanderbilt University': [36.1438, -86.8028],  # 2
     'Washington State University': [46.7338, -117.1498],  # 2
     'Washington University in St. Louis': [38.6488, -90.3108],  # 9
     'Wayne State University': [42.3572, -83.0709],  # 1

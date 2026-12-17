@@ -2903,5 +2903,74 @@
     "-73.9581608"
    ]
   }
+ ],
+ "MIT": [
+  {
+   "place_id": 362634485,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 65066,
+   "lat": "42.3582529",
+   "lon": "-71.0966272",
+   "class": "amenity",
+   "type": "university",
+   "place_rank": 30,
+   "importance": 0.7082147431010908,
+   "addresstype": "amenity",
+   "name": "Massachusetts Institute of Technology",
+   "display_name": "Massachusetts Institute of Technology, Compton Court, MIT, Cambridge, Middlesex County, Massachusetts, 02142, United States",
+   "boundingbox": [
+    "42.3535819",
+    "42.3652645",
+    "-71.1100590",
+    "-71.0817414"
+   ]
+  }
+ ],
+ "Radboud University": [
+  {
+   "place_id": 110643724,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 4747311,
+   "lat": "51.8215173",
+   "lon": "5.8634329",
+   "class": "amenity",
+   "type": "university",
+   "place_rank": 30,
+   "importance": 0.5225935908006523,
+   "addresstype": "amenity",
+   "name": "Radboud Universiteit",
+   "display_name": "Radboud Universiteit, Rein van der Veldepad, Heijendaal, Nijmegen-Midden, Nijmegen, Gelderland, Nederland, 6525 HR, Nederland",
+   "boundingbox": [
+    "51.8164972",
+    "51.8265207",
+    "5.8551532",
+    "5.8765432"
+   ]
+  }
+ ],
+ "Salk Institute": [
+  {
+   "place_id": 316159023,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 368170942,
+   "lat": "32.8869910",
+   "lon": "-117.2461470",
+   "class": "amenity",
+   "type": "library",
+   "place_rank": 30,
+   "importance": 3.750133516437045e-05,
+   "addresstype": "amenity",
+   "name": "Salk Institute Library",
+   "display_name": "Salk Institute Library, Salk Institute Road, La Jolla Farms, Torrey Pines, San Diego, San Diego County, California, 92093, United States",
+   "boundingbox": [
+    "32.8869410",
+    "32.8870410",
+    "-117.2461970",
+    "-117.2460970"
+   ]
+  }
  ]
 }
