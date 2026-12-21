@@ -310,6 +310,7 @@
    * PixelPaws
    * Pixying Behavior
    * pMAT
+   * Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior
    * PosePAL
    * PoseR
    * PrecisionTrack
@@ -422,6 +423,7 @@
    * VocalPy
    * VQ-MAP
    * Wet-dog shake classifier
+   * When to Wait
    * Whisker Tracker
    * WhiskEras
    * WILD (Wireless, Interactive, Lightweight Datalogger)
