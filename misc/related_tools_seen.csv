@@ -764,29 +764,43 @@ https://www.sciencedirect.com/science/article/pii/S0925231226015390,yes,2026,sch
 10.64898/2026.12.06.771725,yes,2026,openalex,2026-12-15,Spec2Track: Compiling Multimodal Specifications into Deterministic Behavior-Tracking Software
 10.1016/j.biopsych.2024.01.007,no,2024,openalex,2026-12-15,Individual Differences in Volitional Social Self-Administration and Motivation in Male and Female Mice Following Social Stress
 10.70675/b7111c87z9c7ez4edezb6f9z72937f43386f,no,2024,openalex,2026-12-15,Computational approaches for quantifying rodent behavior using inertial sensors.
-10.64898/2026.12.09.772775,pending,2026,biorxiv,2026-12-21,Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting
-10.64898/2026.09.24.754020,pending,2026,biorxiv,2026-12-21,Millisecond-scale detection of mouse ultrasonic vocalizations enables closed-loop experiments
-10.1101/2025.05.30.657074,pending,2026,biorxiv,2026-12-21,Molecular logic of pheromone recognition enables rational design of insect behavior modulators
-10.64898/2026.12.13.773700,pending,2026,biorxiv,2026-12-21,SMKA: profiling cross-taxa locomotor transitions by threshold-free segmentation and human-adjudicated state modeling
-10.64898/2026.12.15.774283,pending,2026,biorxiv,2026-12-21,Functional stratification of GRIN variants reveals context-dependent NMDA receptor dysfunction
-10.64898/2026.12.16.774522,pending,2026,biorxiv,2026-12-21,EthoPACER estimates the 3D scene state of interacting mice under physical constraints
-10.64898/2026.06.04.730202,pending,2026,biorxiv,2026-12-21,A sex-balanced longitudinal developmental task-free fMRI rat dataset.
-10.64898/2026.12.15.774355,pending,2026,biorxiv,2026-12-21,"Sex-Robust Lexical Markers of Aphasia: Equivalence, Reliability, and Implications for Clinical Norms and Automated Assessment"
-10.64898/2026.05.10.724088,pending,2026,biorxiv,2026-12-21,Prior scene context reshapes feature reliance during rapid perception
-10.64898/2026.03.12.711349,pending,2026,biorxiv,2026-12-21,From sound to source: Human and model recognition of environmental sounds
-10.1101/2025.08.12.669927,pending,2026,biorxiv,2026-12-21,PrimateFace: a tool for automated cross-species face analysis
-10.64898/2026.12.16.774668,pending,2026,biorxiv,2026-12-21,Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management
-10.64898/2026.12.17.774896,pending,2026,biorxiv,2026-12-21,"Spatial avoidance and escape suppression in golden shiner shoals, with no detectable microplastic effect"
-10.64898/2026.12.18.775064,pending,2026,biorxiv,2026-12-21,Neural tracking of continuous visual and audiovisual speech reflects the predictability of visual and auditory linguistic units
-10.64898/2026.06.14.732143,pending,2026,biorxiv,2026-12-21,Does the frequency dependence of EEG-speech envelope tracking reflect the rates of speech units or pitch?
-10.64898/2026.12.17.774919,pending,2026,biorxiv,2026-12-21,Changes in leg kinematics follow rather than initiate sharp turns in freely walking Drosophila
-10.64898/2026.12.17.774779,pending,2026,biorxiv,2026-12-21,Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study.
-10.64898/2026.12.12.773570,pending,2026,biorxiv,2026-12-21,A computational ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging
-10.64898/2026.12.18.775165,pending,2026,biorxiv,2026-12-21,Shared parieto-frontal neural circuitry but distinct neural representations for spatial attention and serial-order retrieval from verbal working memory
-10.1101/2025.09.18.677029,pending,2026,biorxiv,2026-12-21,Large-language models predict human emotions and their neural correlates
+10.64898/2026.12.09.772775,no,2026,biorxiv,2026-12-21,Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting
+10.64898/2026.09.24.754020,no,2026,biorxiv,2026-12-21,Millisecond-scale detection of mouse ultrasonic vocalizations enables closed-loop experiments
+10.1101/2025.05.30.657074,no,2026,biorxiv,2026-12-21,Molecular logic of pheromone recognition enables rational design of insect behavior modulators
+10.64898/2026.12.13.773700,no,2026,biorxiv,2026-12-21,SMKA: profiling cross-taxa locomotor transitions by threshold-free segmentation and human-adjudicated state modeling
+10.64898/2026.12.15.774283,no,2026,biorxiv,2026-12-21,Functional stratification of GRIN variants reveals context-dependent NMDA receptor dysfunction
+10.64898/2026.12.16.774522,no,2026,biorxiv,2026-12-21,EthoPACER estimates the 3D scene state of interacting mice under physical constraints
+10.64898/2026.06.04.730202,no,2026,biorxiv,2026-12-21,A sex-balanced longitudinal developmental task-free fMRI rat dataset.
+10.64898/2026.12.15.774355,no,2026,biorxiv,2026-12-21,"Sex-Robust Lexical Markers of Aphasia: Equivalence, Reliability, and Implications for Clinical Norms and Automated Assessment"
+10.64898/2026.05.10.724088,no,2026,biorxiv,2026-12-21,Prior scene context reshapes feature reliance during rapid perception
+10.64898/2026.03.12.711349,no,2026,biorxiv,2026-12-21,From sound to source: Human and model recognition of environmental sounds
+10.1101/2025.08.12.669927,no,2026,biorxiv,2026-12-21,PrimateFace: a tool for automated cross-species face analysis
+10.64898/2026.12.16.774668,no,2026,biorxiv,2026-12-21,Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management
+10.64898/2026.12.17.774896,no,2026,biorxiv,2026-12-21,"Spatial avoidance and escape suppression in golden shiner shoals, with no detectable microplastic effect"
+10.64898/2026.12.18.775064,no,2026,biorxiv,2026-12-21,Neural tracking of continuous visual and audiovisual speech reflects the predictability of visual and auditory linguistic units
+10.64898/2026.06.14.732143,no,2026,biorxiv,2026-12-21,Does the frequency dependence of EEG-speech envelope tracking reflect the rates of speech units or pitch?
+10.64898/2026.12.17.774919,no,2026,biorxiv,2026-12-21,Changes in leg kinematics follow rather than initiate sharp turns in freely walking Drosophila
+10.64898/2026.12.17.774779,no,2026,biorxiv,2026-12-21,Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study.
+10.64898/2026.12.12.773570,no,2026,biorxiv,2026-12-21,A computational ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging
+10.64898/2026.12.18.775165,no,2026,biorxiv,2026-12-21,Shared parieto-frontal neural circuitry but distinct neural representations for spatial attention and serial-order retrieval from verbal working memory
+10.1101/2025.09.18.677029,no,2026,biorxiv,2026-12-21,Large-language models predict human emotions and their neural correlates
 10.48730/1xcw-6p96,no,2026,openalex,2026-12-21,Depression-like behaviour in a mouse model of Alzheimer’s disease : a reverse translational study
 10.1016/j.xpro.2026.105052,no,2026,openalex,2026-12-21,"Protocol for structured ethological coding of mouse aggressive behavior using RABET, the real-time animal behavior event tagger"
 10.5281/zenodo.24640318,yes,2026,openalex,2026-12-21,When to Wait: What an Average Delay Hides in Streaming Classification
 10.48550/arxiv.2612.20160,yes,2026,openalex,2026-12-21,Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior
 10.6084/m9.figshare.25897855,no,2024,openalex,2026-12-21,Proceedings of the 13th International Conference on Methods and Techniques in Behavioral Research
 10.1101/168492,no,2017,semantic-scholar,2026-12-21,Stress inverts the role of ventral tegmental area dopamine in social behavior of female mice
+10.64898/2026.12.14.773220,pending,2026,biorxiv,2026-12-28,Current practices and barriers in metadata reporting for video tracking assays
+10.64898/2026.12.14.773242,pending,2026,biorxiv,2026-12-28,Watching robot mistakes: individual changes in visual monitoring reflect safety-related distrust when an industrial cobot makes errors
+10.64898/2026.12.22.776072,pending,2026,biorxiv,2026-12-28,"""I see a voice"": Ear muscle contraction reflects successive phases of brainstem gaze control signals in humans"
+10.64898/2026.12.21.775629,pending,2026,biorxiv,2026-12-28,Ants exhibit flexible sensorimotor control during trail tracking
+10.64898/2026.12.20.775611,pending,2026,biorxiv,2026-12-28,Continuous video tracking reveals daily locomotor rhythms in the aphid pest Rhopalosiphum padi when feeding on an artificial diet
+10.64898/2026.12.20.775649,pending,2026,biorxiv,2026-12-28,Sleep dynamically switches local information processing at human multimodal cortical crossroads
+10.64898/2026.12.22.775979,pending,2026,biorxiv,2026-12-28,Perilesional EEG spectral exponent tracks persistent sleep-like cortical dynamics in post-acute cortical stroke
+10.64898/2026.12.22.776012,pending,2026,biorxiv,2026-12-28,Not bits but steps: How entropy shapes typing times
+10.1101/2025.10.01.679845,pending,2026,biorxiv,2026-12-28,The Ingestive Response Reflects Neural Dynamics in Gustatory Cortex
+10.64898/2026.12.22.775879,pending,2026,biorxiv,2026-12-28,Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain
+10.64898/2026.12.22.776288,pending,2026,biorxiv,2026-12-28,Reliable 3-D Head Pose from Multi-View Keypoint Detections
+10.64898/2026.12.23.776341,pending,2026,biorxiv,2026-12-28,"Rest, darkness, and disturbance by neighbors in group-living Xenopus laevis tadpoles"
+10.64898/2026.12.22.776261,pending,2026,biorxiv,2026-12-28,Cortical Organization of Evoked Behavior Reflects Intrinsic Network Architecture
+10.64898/2026.07.29.741445,pending,2026,biorxiv,2026-12-28,Flexible predictive processing during face perception
